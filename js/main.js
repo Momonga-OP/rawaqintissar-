@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.addEventListener('click', (e) => {
             if (btn.getAttribute('href') === '#whatsapp') {
                 e.preventDefault();
-                window.open('https://wa.me/212XXXXXXXXX?text=Hello%20RawaqIntissar,%20I\'m%20interested%20in%20your%20products', '_blank');
+                window.open('https://wa.me/212614866647?text=Hello%20RawaqIntissar,%20I\'m%20interested%20in%20your%20products', '_blank');
             }
         });
     });
